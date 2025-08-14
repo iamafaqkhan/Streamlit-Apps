@@ -2,9 +2,9 @@ import streamlit as st
 import joblib
 import pandas as pd
 
-columns = joblib.load('columns.pkl')
-scaler = joblib.load('scaler.pkl')
-KNN_model = joblib.load('KNN_heart.pkl')
+columns = joblib.load('./Heart_Disease_prediction/columns.pkl')
+scaler = joblib.load('./Heart_Disease_prediction/scaler.pkl')
+KNN_model = joblib.load('./Heart_Disease_prediction/KNN_heart.pkl')
 
 st.title('Heart Disease Prediction')
 st.markdown('Provide following details')
